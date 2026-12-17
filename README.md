@@ -51,7 +51,7 @@ The microcontroller firmware was written in the Arduino IDE and is located in th
 
 ## Authors
 
-- **Anna Owczarzak** – [@annaowczarzak](https://github.com/annaowczarzak)
+- **Radosław Jurczuk** – [@radoslawjurczuk](https://github.com/radoslawjurczuk)
 - **Amelia Michalska** – [@ameliamichalska](https://github.com/ameliamichalska)
 - **Kacper Janoszek** – [@SurQwaski](https://github.com/SurQwaski)
-- **Radosław Jurczuk** – [@radoslawjurczuk](https://github.com/radoslawjurczuk)
+- **Anna Owczarzak** – [@annaowczarzak](https://github.com/annaowczarzak)
